@@ -1,0 +1,5 @@
+Algorithm,Silhouette↑,Davies-Bouldin↓,Calinski-Harabasz↑
+SHAP K-Means,0.637,0.538,74.57
+SHAP Agglomerative (Ward),0.637,0.538,74.57
+SHAP Spectral (NN),0.279,1.187,25.45
+SHAP Spectral (RBF),0.637,0.538,74.57

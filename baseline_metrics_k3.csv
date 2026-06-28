@@ -1,0 +1,5 @@
+Algorithm,Silhouette↑,Davies-Bouldin↓,Calinski-Harabasz↑
+K-Means,0.4328,0.9266,21.42
+Agglomerative (Ward),0.4168,0.8425,20.27
+Spectral (Nearest-Nbr),0.2213,1.4586,17.84
+Spectral (RBF),0.421,0.9887,21.03

@@ -1,0 +1,9 @@
+Algorithm,Silhouette↑,Davies-Bouldin↓,Calinski-Harabasz↑,Type
+K-Means,0.4328,0.9266,21.42,Baseline
+Agglomerative (Ward),0.4168,0.8425,20.27,Baseline
+Spectral (Nearest-Nbr),0.2213,1.4586,17.84,Baseline
+Spectral (RBF),0.421,0.9887,21.03,Baseline
+SHAP K-Means,0.637,0.538,74.57,SHAP-Supervised
+SHAP Agglomerative (Ward),0.637,0.538,74.57,SHAP-Supervised
+SHAP Spectral (NN),0.279,1.187,25.45,SHAP-Supervised
+SHAP Spectral (RBF),0.637,0.538,74.57,SHAP-Supervised
